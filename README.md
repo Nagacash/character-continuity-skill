@@ -1,17 +1,18 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="AI Film Skills — character continuity for AI-generated film" width="100%">
+  <img src="https://pub.hyperagent.com/api/published/pbf01KZNS7CP0_WR1RXP70AAB373Y3/b_jpg.jpg" alt="AI Film Skills — character continuity for AI-generated film" width="100%">
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-c9b37e?style=flat-square" alt="MIT"></a>
+  <a href="LICENSE-DOCS"><img src="https://img.shields.io/badge/docs-CC%20BY%204.0-c9b37e?style=flat-square" alt="CC BY 4.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-c9b37e?style=flat-square" alt="MIT"></a>
   <img src="https://img.shields.io/badge/skills-1-c9b37e?style=flat-square" alt="1 skill">
   <img src="https://img.shields.io/badge/format-Agent%20Skills-c9b37e?style=flat-square" alt="Agent Skills format">
   <img src="https://img.shields.io/badge/works%20with-Claude%20·%20Hermes%20·%20any%20agent-555?style=flat-square" alt="portable">
 </p>
 
-# AI Film Skills
+# Character Continuity
 
-Production discipline for AI-generated narrative film, written as portable agent skills.
+Production discipline for AI-generated narrative film, written as a portable agent skill.
 
 Plain Markdown. No dependencies, no SDK, no vendor lock-in.
 
@@ -58,7 +59,7 @@ It will not make a model produce frame-identical output — nothing does that in
 Controlled test. Same character, same three story beats, same model (Gemini 3.1 Flash Image), same session. The only variable is the method.
 
 <p align="center">
-  <img src="assets/comparison.jpg" alt="A/B test: without the skill the character changes completely between shots; with the skill she holds" width="100%">
+  <img src="https://pub.hyperagent.com/api/published/pbf01KZNS7KP6_A2FQ4CV5P2ED64CW/comparison.jpg" alt="A/B test: without the skill the character changes completely between shots; with the skill she holds" width="100%">
 </p>
 
 **Top row — without the skill.** Three independent text prompts, the character re-described in words each time. This is what most people do. The result is three different women: different bone structure, different hair, different skin tone. Not one of them is the approved canon frame on the left.
@@ -122,9 +123,9 @@ Drift is invisible shot-to-shot and obvious in aggregate. This is the whole poin
 ### Claude Code
 
 ```bash
-git clone https://github.com/Nagacash/ai-film-skills.git
+git clone https://github.com/Nagacash/character-continuity-skill.git
 mkdir -p ~/.claude/skills
-cp -r ai-film-skills/skills/character-continuity ~/.claude/skills/
+cp -r character-continuity-skill/skills/character-continuity ~/.claude/skills/
 ```
 
 Loads automatically when a task matches. For a single project instead of your whole account, use `.claude/skills/` inside the project directory.
