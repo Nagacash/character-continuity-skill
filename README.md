@@ -68,6 +68,34 @@ Controlled test. Same character, same three story beats, same model (Gemini 3.1 
 
 Both contact sheets were built with `scripts/contact-sheet.sh`, the audit tool in this repo.
 
+### Does it survive motion?
+
+Stills are the easy case. The three approved setup frames from the test above were then animated — one action per clip, locked camera, 6 seconds each — and cut together.
+
+<p align="center">
+  <a href="https://pub.hyperagent.com/api/published/pbf01KZNSBYHP_1W9603GA0MDYKPR7/naga_reel.mp4">
+    <img src="https://pub.hyperagent.com/api/published/pbf01KZNSC50G_D1R9VBE1E3KHR9G9/poster.jpg" alt="Watch the reference clip — three shots, one character" width="100%">
+  </a>
+</p>
+
+<p align="center"><sub><a href="https://pub.hyperagent.com/api/published/pbf01KZNSBYHP_1W9603GA0MDYKPR7/naga_reel.mp4"><b>▶ Watch the reference clip</b></a> — 17s, 1280×720</sub></p>
+
+The audit below samples a frame **4.5 seconds into each clip** — well past the conditioned first frame, where drift would show if it were going to — and tiles them against the canon frame:
+
+<p align="center">
+  <img src="https://pub.hyperagent.com/api/published/pbf01KZNSC9CW_M4SC98CFNPTMZTE0/sheet_video.jpg" alt="Frames sampled mid-clip from all three videos, audited against the canon frame" width="100%">
+</p>
+
+Same woman in a wide, a profile turn and a close-up, across three lighting setups. Built with `scripts/contact-sheet.sh`, which samples video directly.
+
+**A finding from making this clip.** Attempting to pass a character reference image *and* a first frame in the same Veo request fails outright:
+
+```
+Error: Image and reference images cannot be both set.
+```
+
+That is the conditioning-mode exclusivity described in `references/tool-matrix.md`, confirmed against the live API rather than inferred from documentation. It is also why the method builds the setup frame first and animates it second — that sequencing is what makes the constraint a non-issue.
+
 **Honest caveats.** This is one test with one character on one model, not a benchmark. Arm B is not perfect — the 85mm close-up came back looser than the framing asked for. And the result is not surprising: image conditioning beating text description is the mechanism the whole method is built on. The test confirms the mechanism works and shows the size of the gap; it does not prove every claim in these files.
 
 ---
