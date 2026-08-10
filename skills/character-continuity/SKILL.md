@@ -1,7 +1,7 @@
 ---
 name: character-continuity
 description: Guides character and continuity consistency across the shots of an AI-generated film, so a character looks like the same person in every shot. Should be used when planning or producing a multi-shot film, series, ad or music video that features a recurring character, and when diagnosing a face that has drifted, wardrobe that changed between shots, blending between two characters in one frame, or deciding whether a damaged shot should be repaired or regenerated.
-license: MIT
+license: CC-BY-4.0
 version: 0.1.0
 ---
 
