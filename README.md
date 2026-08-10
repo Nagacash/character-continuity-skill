@@ -52,6 +52,8 @@ Plus a **drift-audit script** that tiles your shots against the canon frame so s
 
 It will not make a model produce frame-identical output — nothing does that in 2026. It reduces the failure rate and catches the failures that remain. If you want a magic prompt, this is the wrong repo.
 
+**It also assumes your tool accepts image input.** The core of the method is conditioning on an approved canon frame. If your pipeline is text-to-video only — as many MCP servers and API wrappers are — the canon frame, turnarounds and frame chaining are unavailable to you. The identity block, casting discipline, continuity sheet and audit script still apply, and `SKILL.md` has a section on getting the most out of a text-only pipeline. But be clear-eyed: text conditioning alone is the weakest lever here, and the A/B below shows exactly how weak.
+
 ---
 
 ## Does it actually work?

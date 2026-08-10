@@ -78,6 +78,33 @@ Quick routing:
 
 Before designing a sequence, check whether your tool lets you combine identity references with first/last-frame conditioning — several do not, and the workflow below is structured so you do not need them to.
 
+### If your tool has no image input at all
+
+Some pipelines are text-to-video only — no reference images, no first frame. Plenty of MCP servers and API wrappers expose only a text endpoint. **Say so up front rather than pretending the method still fully applies.**
+
+What still works, and is worth doing:
+
+- The **locked identity block**, pasted verbatim into every prompt. This is the single highest-value technique available to you
+- **Distinctive casting**, expressed in text — specific, unusual features rather than attractive generic ones
+- The **scene block** and **negative lists**
+- **Fixed seed**, where the tool exposes one
+- **One action per clip**, short durations
+- The **continuity sheet** — it tracks your decisions, not the tool's capabilities
+- The **audit script** — it samples finished output, so it works regardless of how that output was made
+
+What is simply unavailable: the canon frame, turnarounds, detail plates, setup frames, and last-frame chaining. All of those require an image input.
+
+**Be realistic about the ceiling.** Text conditioning alone is the weakest lever in this document, and the A/B test in the repo README demonstrates the failure directly: three text-only prompts describing the same woman produced three visibly different people. A disciplined identity block narrows that gap. It does not close it.
+
+So, in order of preference:
+
+1. **Get an image input.** Even a tool that only accepts a first frame changes the outcome more than any prompt engineering will. This is worth switching tools for
+2. If you are stuck with text-only, **generate several candidates per shot and select** for identity, rather than accepting the first result. You are replacing conditioning with search
+3. Keep the character in **fewer, longer shots** rather than many short ones. Every new generation is another roll of the dice, so take fewer rolls
+4. Favour framings that hide the failure surface — wider shots, back-of-head, silhouette, obscured faces — and spend your close-ups where identity matters most dramatically
+
+Point 4 is a real technique, not a consolation prize. Directors have always covered casting and continuity problems with staging. If the tool cannot hold a face in close-up, write fewer close-ups.
+
 ---
 
 ## 3. Diagnose drift
