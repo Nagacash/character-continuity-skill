@@ -1,0 +1,35 @@
+name: This didn't work for me
+description: The method failed on your character, tool or pipeline
+title: "[negative result] "
+labels: ["negative-result"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Negative results are useful and rarely published. Specifics beat impressions.
+  - type: input
+    id: tool
+    attributes:
+      label: Tool and model
+      placeholder: "Kling 3.0 via MCP, text-to-video only"
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: What you did
+      description: Which parts of the method you applied
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead
+      description: How the character drifted, at which shot, and what it looked like
+    validations:
+      required: true
+  - type: textarea
+    id: audit
+    attributes:
+      label: Contact sheet
+      description: If you ran scripts/contact-sheet.sh, drag the output in here

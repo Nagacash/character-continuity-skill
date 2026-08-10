@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Character Continuity: production discipline for AI-generated narrative film"
+message: "If you use this method or adapt it, please cite it. The documentation is CC BY 4.0, so attribution is the licence condition."
+type: software
+authors:
+  - family-names: Holda
+    given-names: Maurice
+    affiliation: Naga Codex
+    city: Hamburg
+    country: DE
+repository-code: "https://github.com/Nagacash/character-continuity-skill"
+abstract: >-
+  A portable agent skill encoding the production discipline required to keep a
+  character recognisably the same person across every shot of an AI-generated
+  film. Covers casting and canon frames, locked identity blocks, per-tool
+  identity mechanisms organised by conditioning mode, a seven-cause drift
+  diagnosis taxonomy, continuity sheets ported from live-action script
+  supervision, multi-character staging, repair-versus-regenerate decisions,
+  and a drift-audit script.
+keywords:
+  - ai-film
+  - character-consistency
+  - generative-video
+  - agent-skills
+  - film-production
+  - continuity
+license: CC-BY-4.0
+version: 0.2.0
+date-released: "2026-08-10"

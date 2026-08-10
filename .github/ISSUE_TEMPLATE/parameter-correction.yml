@@ -1,0 +1,38 @@
+name: Parameter correction
+description: A number, limit or capability in the skill is out of date or wrong
+title: "[correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The most valuable issue you can open. Tool parameters change monthly and
+        a wrong one costs somebody a day of work.
+  - type: input
+    id: location
+    attributes:
+      label: Where is it
+      description: File and, if you can, the line or section
+      placeholder: "references/tool-matrix.md — Midjourney section"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What it currently says
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Link to current vendor documentation, or describe the test you ran
+      placeholder: "https://docs.example.com/... — or: tested against the API on 2026-08-10, got this error"
+    validations:
+      required: true
