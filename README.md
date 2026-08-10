@@ -72,15 +72,7 @@ Both contact sheets were built with `scripts/contact-sheet.sh`, the audit tool i
 
 ### Does it survive motion?
 
-Stills are the easy case. The three approved setup frames from the test above were then animated — one action per clip, locked camera, 6 seconds each — and cut together.
-
-<p align="center">
-  <a href="https://pub.hyperagent.com/api/published/pbf01KZNSBYHP_1W9603GA0MDYKPR7/naga_reel.mp4">
-    <img src="https://pub.hyperagent.com/api/published/pbf01KZNSC50G_D1R9VBE1E3KHR9G9/poster.jpg" alt="Watch the reference clip — three shots, one character" width="100%">
-  </a>
-</p>
-
-<p align="center"><sub><a href="https://pub.hyperagent.com/api/published/pbf01KZNSBYHP_1W9603GA0MDYKPR7/naga_reel.mp4"><b>▶ Watch the reference clip</b></a> — 17s, 1280×720</sub></p>
+Stills are the easy case. The three approved setup frames from the test above were then animated — one action per clip, locked camera, 6 seconds each.
 
 The audit below samples a frame **4.5 seconds into each clip** — well past the conditioned first frame, where drift would show if it were going to — and tiles them against the canon frame:
 
