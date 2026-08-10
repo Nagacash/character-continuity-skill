@@ -272,4 +272,4 @@ Attribution for the documentation, wherever it's reasonable to put it:
 
 > Character continuity method by Naga Codex (Maurice Holda) — https://github.com/Nagacash/character-continuity-skill
 
-Created by **[Naga Codex](https://mauriceholda.netlify.app/)** — Maurice Holda, Hamburg.
+Created by **[Naga Codex](https://nagacodex.cloud/)** — Maurice Holda, Hamburg.
