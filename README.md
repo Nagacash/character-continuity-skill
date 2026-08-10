@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://pub.hyperagent.com/api/published/pbf01KZNS7CP0_WR1RXP70AAB373Y3/b_jpg.jpg" alt="AI Film Skills — character continuity for AI-generated film" width="100%">
+  <img src="https://pub.hyperagent.com/api/published/pbf01KZNX0N2D_BZ1CTC4KG7KMM6CC/banner_v2.jpg" alt="Character Continuity — keep one face across every shot of an AI film" width="100%">
 </p>
 
 <p align="center">
