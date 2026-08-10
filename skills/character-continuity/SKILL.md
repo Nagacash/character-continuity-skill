@@ -25,10 +25,10 @@ One approved master image. Once approved, **never regenerate it**. Everything el
 
 - Front-facing, neutral expression, mouth closed, eyes to camera
 - Even, soft, neutral lighting. No dramatic key, no colour cast — dramatic light bakes shadow into the identity and poisons every downstream shot
-- Clean background, minimum 1024px short side
+- Clean background, minimum 1024px short side [PRACTITIONER: a working floor, not a documented threshold]
 - Head and shoulders with headroom, not a tight crop. Models need the jaw-to-shoulder relationship
 
-For an invented character, generate 10–20 candidates and cast deliberately. **Judge on distinctiveness, not beauty.** A face with a specific feature — a broken nose, heavy brows, deep-set eyes, a gap tooth — appears to hold better than a conventionally attractive average face, which regresses toward the model's mean face under pressure. [PRACTITIONER: consistent with how regression-to-mean works, but I know of no formal measurement. It costs nothing to test on your own material.]
+For an invented character, generate 10–20 candidates and cast deliberately [PRACTITIONER: the number is judgement, not measurement — cast until one is distinctive, however many that takes]. **Judge on distinctiveness, not beauty.** A face with a specific feature — a broken nose, heavy brows, deep-set eyes, a gap tooth — appears to hold better than a conventionally attractive average face, which regresses toward the model's mean face under pressure. [PRACTITIONER: consistent with how regression-to-mean works, but I know of no formal measurement. It costs nothing to test on your own material.]
 
 ### The turnaround set
 
@@ -187,7 +187,7 @@ Before any shot enters the cut:
 - [ ] **Reject any version that is sharper but less recognisably the same person**
 - [ ] Keep a lossless intermediate so a bad pass can be replaced without re-running the chain
 
-**The drift audit.** Every 8–10 shots, contact-sheet the accepted shots against the canon frame. Slow drift is invisible shot-to-shot and obvious in aggregate. Catching it at shot 10 costs ten regenerations. Catching it at shot 60 costs the film.
+**The drift audit.** Every 8–10 shots, contact-sheet the accepted shots against the canon frame [PRACTITIONER: the interval is my habit, not a measured optimum — audit more often on long productions]. Slow drift is invisible shot-to-shot and obvious in aggregate. Catching it at shot 10 costs ten regenerations. Catching it at shot 60 costs the film.
 
 ---
 

@@ -57,11 +57,15 @@ Both isolated passes derive from the same base clip, so lighting and background 
 
 ---
 
-## Midjourney V7 — Omni Reference
+## Midjourney — Omni Reference
 
 `--oref [URL] --ow [1-1000, default 100]`
 
-V7 is omni-reference-first. `--cref` is the legacy V6 mechanism and is documented to distort real people's faces — do not lead with it for new work.
+**The gotcha that costs people a day:** as of August 2026 the current default model is **V8.2** (released 24 July 2026), but Omni Reference is a **V7-only** feature. Adding `--oref` to a prompt while on a V8-family model does not fail — Midjourney silently routes the job to V7 to render it. You get V7 aesthetics back and no warning that it happened.
+
+So identity locking and the V8 look are, in practice, mutually exclusive on Midjourney right now. If you need native V8 output, Midjourney points you at personalisation, image prompts and style references instead of `--oref`.
+
+`--cref` is the older V6 mechanism and is documented to distort real people's faces — do not reach for it in new work.
 
 - `--ow` bands: 1–50 loose stylistic reinterpretation; ~100 balanced default; 50–250 practical sweet spot; above 400 unpredictable, with reported quality degradation [PRACTITIONER — the 1–1000 range and 100 default are documented; the bands are reported experience]
 - Accepts **one image only**. Pair with `--sref` for style, so identity and art direction stay independently tunable
