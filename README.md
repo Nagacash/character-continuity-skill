@@ -18,6 +18,8 @@ Plain Markdown. No dependencies, no SDK, no vendor lock-in.
 
 ---
 
+**Blog:** [Character Continuity: a free skill that keeps one face across your shots](https://www.naga-films.com/blog/en/character-continuity-skill)
+
 ## The problem this solves
 
 You generate shot 1. Your character looks great.
